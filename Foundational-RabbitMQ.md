@@ -1,12 +1,5 @@
 # Foundational RabbitMQ
 
-Chapter: 1
-Created By: 현수 조
-Last Edited: Feb 01, 2020 11:00 AM
-Status: Done ✅
-Tags: RabbitMQ
-Type: Book
-
 > RabbitMQ는 분산 소프트웨어 아키텍처를 위한 가볍고 강력한 도구이다.
 
 # RabbitMQ의 기능과 장점
